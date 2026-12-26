@@ -1,0 +1,9 @@
+[submodule "modules/pose"]
+	path = modules/pose
+	url = ../improvpose
+[submodule "modules/plant"]
+	path = modules/plant
+	url = ../improvplant
+[submodule "modules/place"]
+	path = modules/place
+	url = ../improvplace

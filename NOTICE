@@ -1,0 +1,21 @@
+ImprovSeed
+Copyright 2026 Triple NEI Games (3xNEI) and the ImprovSeed contributors
+
+This product includes software developed as ImprovSeed and its modules
+(ImprovPose, ImprovPlant, ImprovPlace): engines that grow game content from an
+artist's own drawn parts by Pollination: ground truth from the artist, a seed
+of rules, strict automatic verification (autoQC), and grafting.
+
+The Apache License 2.0 (see LICENSE) covers the ImprovSeed engine code only.
+It does not cover any artwork, characters or creative output. Ownership of
+artwork and of everything grown from it is set out in ARTISTS.md, which must
+be kept with this NOTICE in any redistribution.
+
+The Orchard, the pilot orchard shown at https://3xnei.games, is the artist's
+own work: its characters (Brocco, Clammy Hape, Freestyle Quack, Gary Watt,
+Phoebe Dashh, Samu Heart, Stingy Tulip and Voidya Moth), plants and buildings.
+They are not part of this product and are not licensed under the Apache License.
+
+"ImprovSeed", "ImprovPose", "ImprovPlant", "ImprovPlace", "The Orchard",
+"3xNEI" and "Triple NEI Games" are names of their owners. The Apache License
+does not grant permission to use them (section 6).
